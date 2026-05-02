@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**RastonSimwanza/RastonSimwanza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Raston Simwanza 🇿🇲
+### Aspiring AI Engineer | Computer Science @ UNZA
 
-Here are some ideas to get you started:
+> "Thinking is difficult, that’s why most people judge. | Can’t beat someone who never quits."
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Current Focus**: Building real-world solutions and learning the math behind AI.
+- 🎓 **Education**: Pursuing a B.Sc. in Computer Science at the University of Zambia.
+- 💼 **Experience**: Former Customer Care Executive at iSON Xperiences (Zambia).
+- ♟️ **Logic**: 2000+ Rated Lichess player.
+- ⚡ **Goal**: Actively learning and participating in national development through technology.
+
+---
+
+### 🌐 Connect with me:
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Facebook](https://shields.io)](https://www.facebook.com/profile.php?id=61586099411891)
+
